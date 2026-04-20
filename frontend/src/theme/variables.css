@@ -1,0 +1,196 @@
+/* ============================================================
+   ECOTRASH — Design System Tokens
+   Design Chief · Design Squad
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* ── Palette ─────────────────────────────────────────────── */
+:root {
+  /* Green scale */
+  --eco-green-900: #1b5e20;
+  --eco-green-800: #256427;
+  --eco-green-700: #2e7d32;
+  --eco-green-600: #388e3c;
+  --eco-green-500: #43a047;
+  --eco-green-400: #66bb6a;
+  --eco-green-300: #81c784;
+  --eco-green-200: #a5d6a7;
+  --eco-green-100: #c8e6c9;
+  --eco-green-50:  #e8f5e9;
+
+  /* Earth scale */
+  --eco-earth-900: #3e2723;
+  --eco-earth-700: #4e342e;
+  --eco-earth-500: #6d4c41;
+  --eco-earth-300: #a1887f;
+  --eco-earth-100: #d7ccc8;
+
+  /* Sky (info) */
+  --eco-sky-600: #0277bd;
+  --eco-sky-500: #0288d1;
+  --eco-sky-100: #b3e5fc;
+
+  /* Neutral eco */
+  --eco-bg:             #f4faf4;
+  --eco-bg-warm:        #fafdf7;
+  --eco-surface:        #ffffff;
+  --eco-surface-raised: #f0f7f0;
+  --eco-border:         #c8e6c9;
+  --eco-border-subtle:  #e0f0e0;
+
+  /* Text */
+  --eco-text-primary:   #1c2b1c;
+  --eco-text-secondary: #4a6349;
+  --eco-text-muted:     #7a9a7a;
+
+  /* Semantic */
+  --eco-success: #2e7d32;
+  --eco-warning: #e65100;
+  --eco-error:   #b71c1c;
+  --eco-info:    #0277bd;
+
+  /* ── Typography ─────────────────────────────────────────── */
+  --eco-font: 'Plus Jakarta Sans', 'Nunito', 'Inter', system-ui, sans-serif;
+
+  --eco-text-xs:   0.75rem;   /* 12px */
+  --eco-text-sm:   0.875rem;  /* 14px */
+  --eco-text-base: 1rem;      /* 16px */
+  --eco-text-lg:   1.125rem;  /* 18px */
+  --eco-text-xl:   1.25rem;   /* 20px */
+  --eco-text-2xl:  1.5rem;    /* 24px */
+  --eco-text-3xl:  1.875rem;  /* 30px */
+  --eco-text-4xl:  2.25rem;   /* 36px */
+
+  --eco-weight-regular:   400;
+  --eco-weight-medium:    500;
+  --eco-weight-semibold:  600;
+  --eco-weight-bold:      700;
+  --eco-weight-extrabold: 800;
+
+  /* ── Spacing ─────────────────────────────────────────────── */
+  --eco-space-1:  4px;
+  --eco-space-2:  8px;
+  --eco-space-3:  12px;
+  --eco-space-4:  16px;
+  --eco-space-5:  20px;
+  --eco-space-6:  24px;
+  --eco-space-8:  32px;
+  --eco-space-10: 40px;
+  --eco-space-12: 48px;
+
+  /* ── Radius ──────────────────────────────────────────────── */
+  --eco-radius-xs:   6px;
+  --eco-radius-sm:   10px;
+  --eco-radius-md:   14px;
+  --eco-radius-lg:   20px;
+  --eco-radius-xl:   28px;
+  --eco-radius-2xl:  36px;
+  --eco-radius-full: 9999px;
+
+  /* ── Shadows ─────────────────────────────────────────────── */
+  --eco-shadow-sm:       0 1px 6px rgba(27, 94, 32, 0.07);
+  --eco-shadow-card:     0 2px 14px rgba(27, 94, 32, 0.09);
+  --eco-shadow-elevated: 0 6px 28px rgba(27, 94, 32, 0.16);
+  --eco-shadow-fab:      0 8px 24px rgba(27, 94, 32, 0.38);
+  --eco-shadow-sheet:    0 -4px 32px rgba(27, 94, 32, 0.14);
+
+  /* ── Transitions ─────────────────────────────────────────── */
+  --eco-transition-fast:   150ms ease;
+  --eco-transition-base:   250ms ease;
+  --eco-transition-slow:   400ms ease;
+
+  /* ── Gradients ───────────────────────────────────────────── */
+  --eco-gradient-primary:  linear-gradient(135deg, #2e7d32 0%, #43a047 100%);
+  --eco-gradient-hero:     linear-gradient(160deg, #e8f5e9 0%, #f4faf4 60%, #fff8e1 100%);
+  --eco-gradient-card:     linear-gradient(135deg, #f4faf4 0%, #e8f5e9 100%);
+  --eco-gradient-earth:    linear-gradient(135deg, #4e342e 0%, #6d4c41 100%);
+
+  /* ── Ionic Theme Overrides ───────────────────────────────── */
+
+  /* Primary — Forest Green */
+  --ion-color-primary:              #2e7d32;
+  --ion-color-primary-rgb:          46, 125, 50;
+  --ion-color-primary-contrast:     #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade:        #286e2d;
+  --ion-color-primary-tint:         #438a47;
+
+  /* Secondary — Earth Brown */
+  --ion-color-secondary:              #6d4c41;
+  --ion-color-secondary-rgb:          109, 76, 65;
+  --ion-color-secondary-contrast:     #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade:        #60433a;
+  --ion-color-secondary-tint:         #7c5e54;
+
+  /* Tertiary — Leaf */
+  --ion-color-tertiary:              #43a047;
+  --ion-color-tertiary-rgb:          67, 160, 71;
+  --ion-color-tertiary-contrast:     #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade:        #3b8d3f;
+  --ion-color-tertiary-tint:         #56aa59;
+
+  /* Semantic */
+  --ion-color-success:          #2e7d32;
+  --ion-color-success-rgb:      46, 125, 50;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-shade:    #286e2d;
+  --ion-color-success-tint:     #438a47;
+
+  --ion-color-warning:          #e65100;
+  --ion-color-warning-rgb:      230, 81, 0;
+  --ion-color-warning-contrast: #ffffff;
+  --ion-color-warning-shade:    #cb4700;
+  --ion-color-warning-tint:     #e96211;
+
+  --ion-color-danger:          #b71c1c;
+  --ion-color-danger-rgb:      183, 28, 28;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-shade:    #a11919;
+  --ion-color-danger-tint:     #be3333;
+
+  /* App globals */
+  --ion-background-color:     #f4faf4;
+  --ion-text-color:           #1c2b1c;
+  --ion-font-family:          var(--eco-font);
+
+  --ion-toolbar-background:   #ffffff;
+  --ion-toolbar-color:        #1c2b1c;
+  --ion-toolbar-border-color: #e0f0e0;
+
+  --ion-tab-bar-background:       #ffffff;
+  --ion-tab-bar-border-color:     #c8e6c9;
+  --ion-tab-bar-color:            #7a9a7a;
+  --ion-tab-bar-color-selected:   #2e7d32;
+
+  --ion-card-background:  #ffffff;
+  --ion-item-background:  #ffffff;
+  --ion-border-color:     #c8e6c9;
+}
+
+/* ── Dark Mode ───────────────────────────────────────────── */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --eco-bg:             #0e1f0e;
+    --eco-bg-warm:        #111f11;
+    --eco-surface:        #172317;
+    --eco-surface-raised: #1e2e1e;
+    --eco-border:         #2d4d2d;
+    --eco-border-subtle:  #1e3a1e;
+    --eco-text-primary:   #e8f5e9;
+    --eco-text-secondary: #a5c9a5;
+    --eco-text-muted:     #6a906a;
+
+    --eco-gradient-hero: linear-gradient(160deg, #0e1f0e 0%, #172317 60%, #1f1a0e 100%);
+
+    --ion-background-color:   #0e1f0e;
+    --ion-text-color:         #e8f5e9;
+    --ion-toolbar-background: #172317;
+    --ion-tab-bar-background: #172317;
+    --ion-tab-bar-border-color: #2d4d2d;
+    --ion-card-background:    #172317;
+    --ion-item-background:    #172317;
+  }
+}

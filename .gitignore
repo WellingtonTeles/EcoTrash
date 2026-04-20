@@ -1,0 +1,36 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Node / JS
+**/node_modules/
+**/dist/
+**/coverage/
+**/npm-debug.log*
+**/yarn-error.log*
+**/*.local
+
+# Secrets
+**/.env
+**/google-services.json
+**/GoogleService-Info.plist
+**/local.properties
+**/*.keystore
+**/*.jks
+
+# Android generated files
+frontend/android/.gradle/
+frontend/android/.idea/
+frontend/android/build/
+frontend/android/app/build/
+frontend/android/app/src/main/assets/public/
+frontend/android/app/src/main/assets/capacitor.config.json
+frontend/android/app/src/main/assets/capacitor.plugins.json
+
+# iOS generated files
+frontend/ios/App/App/public/
+frontend/ios/App/App/capacitor.config.json
+frontend/ios/App/App/App.xcworkspace/
+frontend/ios/DerivedData/
